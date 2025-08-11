@@ -43,7 +43,7 @@ const slides = [
 
 export function HeroCarousel() {
     const plugin = React.useRef(
-        Autoplay({ delay: 5000, stopOnInteraction: true })
+        Autoplay({ delay: 15000, stopOnInteraction: true, stopOnLastSnap: true })
     );
 
   return (
@@ -51,7 +51,7 @@ export function HeroCarousel() {
       <Carousel 
         plugins={[plugin.current]}
         className="w-full" 
-        opts={{ loop: true }}
+        opts={{ loop: false }}
         onMouseEnter={plugin.current.stop}
         onMouseLeave={plugin.current.reset}
        >
