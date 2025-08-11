@@ -12,7 +12,7 @@ const stores = [
     hours: 'Lun-Sáb: 10am - 8pm, Dom: 12pm - 6pm',
     lat: -17.77,
     lng: -63.18,
-    image: '/assets/Fachadas/Fachada1.png',
+    image: '/Fachadas/Fachada1.png',
     hint: 'modern toy store',
   },
   {
@@ -22,7 +22,7 @@ const stores = [
     hours: 'Lun-Sáb: 10am - 9pm, Dom: 11am - 7pm',
     lat: -16.5,
     lng: -68.15,
-    image: '/assets/Fachadas/Fachada2.png',
+    image: '/Fachadas/Fachada2.png',
     hint: 'store facade city',
   },
   {
@@ -32,7 +32,7 @@ const stores = [
     hours: 'Lun-Sáb: 10am - 8pm, Dom: 12pm - 6pm',
     lat: -17.39,
     lng: -66.16,
-    image: '/assets/Fachadas/Fachada3.png',
+    image: '/Fachadas/Fachada3.png',
     hint: 'friendly storefront',
   },
   {
@@ -42,7 +42,7 @@ const stores = [
     hours: 'Mon-Sat: 9am - 9pm, Sun: 11am - 6pm',
     lat: -21.53,
     lng: -64.73,
-    image: '/assets/Fachadas/Fachada4.png',
+    image: '/Fachadas/Fachada4.png',
     hint: 'charming toy shop',
   },
   {
@@ -52,7 +52,7 @@ const stores = [
     hours: 'Mon-Sat: 9am - 7pm, Sun: Closed',
     lat: -11.0,
     lng: -66.07,
-    image: '/assets/Fachadas/Fachada1.png',
+    image: '/Fachadas/Fachada1.png',
     hint: 'local toy store',
   },
 ];

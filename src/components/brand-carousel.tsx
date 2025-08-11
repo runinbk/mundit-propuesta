@@ -11,14 +11,14 @@ import {
 import { useTranslations } from "next-intl";
 
 const brands = [
-    { name: "Generic Blocks Brand", logo: "/assets/Logos/logo1.PNG", hint: "blocks logo" },
-    { name: "Adventure Figures", logo: "/assets/Logos/logo2.PNG", hint: "adventure logo" },
-    { name: "Creative Dolls", logo: "/assets/Logos/logo3.PNG", hint: "dolls logo" },
-    { name: "Puzzle Masters", logo: "/assets/Logos/logo4.PNG", hint: "puzzle logo" },
-    { name: "Electronic Toys Co.", logo: "/assets/Logos/logo1.PNG", hint: "tech toy logo" },
-    { name: "Art-a-Roo", logo: "/assets/Logos/logo2.PNG", hint: "art logo" },
-    { name: "Construct-a-World", logo: "/assets/Logos/logo3.PNG", hint: "construction logo" },
-    { name: "Gamer's Guild", logo: "/assets/Logos/logo4.PNG", hint: "game logo" },
+    { name: "Generic Blocks Brand", logo: "/Logos/logo1.PNG", hint: "blocks logo" },
+    { name: "Adventure Figures", logo: "/Logos/logo2.PNG", hint: "adventure logo" },
+    { name: "Creative Dolls", logo: "/Logos/logo3.PNG", hint: "dolls logo" },
+    { name: "Puzzle Masters", logo: "/Logos/logo4.PNG", hint: "puzzle logo" },
+    { name: "Electronic Toys Co.", logo: "/Logos/logo1.PNG", hint: "tech toy logo" },
+    { name: "Art-a-Roo", logo: "/Logos/logo2.PNG", hint: "art logo" },
+    { name: "Construct-a-World", logo: "/Logos/logo3.PNG", hint: "construction logo" },
+    { name: "Gamer's Guild", logo: "/Logos/logo4.PNG", hint: "game logo" },
   ];
 
 export function BrandCarousel() {

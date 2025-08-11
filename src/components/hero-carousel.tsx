@@ -22,7 +22,7 @@ export function HeroCarousel() {
 
     const slides = [
       {
-        image: "/assets/Portadas/portada1.png",
+        image: "/Portadas/portada1.png",
         hint: "happy children playing",
         title: t('slide1Title'),
         subtitle: t('slide1Subtitle'),
@@ -30,7 +30,7 @@ export function HeroCarousel() {
         href: "/products?category=new",
       },
       {
-        image: "/assets/Portadas/portada2.png",
+        image: "/Portadas/portada2.png",
         hint: "family playing board game",
         title: t('slide2Title'),
         subtitle: t('slide2Subtitle'),
@@ -38,7 +38,7 @@ export function HeroCarousel() {
         href: "/products?sale=true",
       },
       {
-        image: "/assets/Portadas/portada3.png",
+        image: "/Portadas/portada3.png",
         hint: "child building robot",
         title: t('slide3Title'),
         subtitle: t('slide3Subtitle'),
@@ -46,7 +46,7 @@ export function HeroCarousel() {
         href: "/products?category=educational",
       },
       {
-        image: "/assets/Portadas/portada4.png",
+        image: "/Portadas/portada4.png",
         hint: "child building robot",
         title: t('slide3Title'),
         subtitle: t('slide3Subtitle'),
@@ -54,7 +54,7 @@ export function HeroCarousel() {
         href: "/products?category=educational",
       },
       {
-        image: "/assets/Portadas/portada5.png",
+        image: "/Portadas/portada5.png",
         hint: "child building robot",
         title: t('slide3Title'),
         subtitle: t('slide3Subtitle'),

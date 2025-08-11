@@ -5,10 +5,10 @@ import { useTranslations } from "next-intl";
 
 // Mock data for demonstration
 const allProducts = [
-  { id: '1', name: "Dino Explorer Playset", brand: "ToyCo", age: "3-5", image: "/assets/productos/producto1.png", hint: "dinosaur toys", category: "Action Figures", character: "Dinosaurs" },
-  { id: '2', name: "Galactic Starship", brand: "CosmoToys", age: "6-8", image: "/assets/productos/producto2.png", hint: "space ship", category: "Building Sets", character: "Space" },
-  { id: '3', name: "Enchanted Castle", brand: "FairyTale", age: "4-7", image: "/assets/productos/producto3.png", hint: "princess castle", category: "Dolls & Accessories", character: "Princess" },
-  { id: '4', name: "Robo-Bot Builder Kit", brand: "Innovate", age: "8+", image: "/assets/productos/producto4.png", hint: "robot kit", category: "Educational", character: "Robots" },
+  { id: '1', name: "Dino Explorer Playset", brand: "ToyCo", age: "3-5", image: "/productos/producto1.png", hint: "dinosaur toys", category: "Action Figures", character: "Dinosaurs" },
+  { id: '2', name: "Galactic Starship", brand: "CosmoToys", age: "6-8", image: "/productos/producto2.png", hint: "space ship", category: "Building Sets", character: "Space" },
+  { id: '3', name: "Enchanted Castle", brand: "FairyTale", age: "4-7", image: "/productos/producto3.png", hint: "princess castle", category: "Dolls & Accessories", character: "Princess" },
+  { id: '4', name: "Robo-Bot Builder Kit", brand: "Innovate", age: "8+", image: "/productos/producto4.png", hint: "robot kit", category: "Educational", character: "Robots" },
   { id: '5', name: "Puzzle Planet", brand: "PuzzleMe", age: "6-8", image: "https://placehold.co/400x400.png", hint: "jigsaw puzzle", category: "Puzzles", character: "N/A" },
   { id: '6', name: "Creative Clay Kit", brand: "ArtFun", age: "4-7", image: "https://placehold.co/400x400.png", hint: "craft kit", category: "Arts & Crafts", character: "N/A" },
   { id: '7', name: "Mega Crane Construction", brand: "BuildIt", age: "6-8", image: "https://placehold.co/400x400.png", hint: "construction toy", category: "Vehicles", character: "Construction" },
