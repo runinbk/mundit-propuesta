@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next-intl/link';
+import Link from 'next/link';
 import { ChevronLeft, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';

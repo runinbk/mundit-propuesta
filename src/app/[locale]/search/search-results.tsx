@@ -1,7 +1,7 @@
 import { improveSearchExperience } from '@/app/actions';
 import { ProductCard } from '@/components/product-card';
 import { Button } from '@/components/ui/button';
-import Link from 'next-intl/link';
+import Link from 'next/link';
 
 // Mock data
 const allProducts = [

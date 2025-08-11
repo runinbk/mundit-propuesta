@@ -2,7 +2,7 @@ import { HeroCarousel } from "@/components/hero-carousel";
 import { BrandCarousel } from "@/components/brand-carousel";
 import { ProductCard } from "@/components/product-card";
 import { Button } from "@/components/ui/button";
-import Link from "next-intl/link";
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 

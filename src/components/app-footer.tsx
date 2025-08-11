@@ -1,4 +1,4 @@
-import Link from "next-intl/link";
+import Link from "next/link";
 import { ToyBrick, Twitter, Facebook, Instagram } from "lucide-react";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
