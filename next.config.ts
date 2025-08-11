@@ -5,6 +5,7 @@ const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
   /* config options here */
+  staticPageGenerationTimeout: 1000,
   typescript: {
     ignoreBuildErrors: true,
   },
