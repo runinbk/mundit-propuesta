@@ -24,9 +24,6 @@ const brands = [
 
 export function BrandCarousel() {
   const t = useTranslations('HomePage');
-  const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnFocusIn: false })
-  );
 
   return (
     <section className="py-12 md:py-16 bg-muted/50">
@@ -35,7 +32,13 @@ export function BrandCarousel() {
           {t('trustedBrands')}
         </h2>
         <Carousel
-          plugins={[plugin.current]}
+           plugins={[
+            Autoplay({
+              delay: 0,
+              stopOnInteraction: false,
+              stopOnMouseEnter: false,
+            }),
+          ]}
           className="w-full"
           opts={{
             align: "start",
@@ -43,7 +46,7 @@ export function BrandCarousel() {
           }}
         >
           <CarouselContent className="-ml-4">
-            {brands.map((brand, index) => (
+            {brands.concat(brands).map((brand, index) => ( // Duplicate for seamless loop
               <CarouselItem key={index} className="pl-4 basis-1/3 sm:basis-1/4 md:basis-1/5 lg:basis-1/6">
                 <Link
                   href={`/products?brand=${encodeURIComponent(brand.name)}`}
