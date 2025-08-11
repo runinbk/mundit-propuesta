@@ -12,7 +12,7 @@ const featuredProducts = [
     name: "Colorful Building Block Set",
     brand: "Generic Blocks Brand",
     age: "3-5",
-    image: "https://placehold.co/400x400.png",
+    image: "/assets/productos/producto1.png",
     hint: "colorful building blocks"
   },
   {
@@ -20,7 +20,7 @@ const featuredProducts = [
     name: "Adventure Action Figure",
     brand: "Adventure Figures",
     age: "6-8",
-    image: "https://placehold.co/400x400.png",
+    image: "/assets/productos/producto2.png",
     hint: "superhero action figure"
   },
   {
@@ -28,7 +28,7 @@ const featuredProducts = [
     name: "Creative Princess Doll",
     brand: "Creative Dolls",
     age: "4-7",
-    image: "https://placehold.co/400x400.png",
+    image: "/assets/productos/producto3.png",
     hint: "elegant princess doll"
   },
   {
@@ -36,7 +36,7 @@ const featuredProducts = [
     name: "Remote-Controlled Car",
     brand: "Electronic Toys Co.",
     age: "8+",
-    image: "https://placehold.co/400x400.png",
+    image: "/assets/productos/producto4.png",
     hint: "red sports car"
   },
 ];
