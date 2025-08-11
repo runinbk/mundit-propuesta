@@ -2,9 +2,8 @@
 
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "next-intl/link";
 import Autoplay from "embla-carousel-autoplay";
-import { Card, CardContent } from "@/components/ui/card";
 import {
   Carousel,
   CarouselContent,
@@ -13,38 +12,40 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { Button } from "@/components/ui/button";
-
-const slides = [
-  {
-    image: "https://placehold.co/1200x600.png",
-    hint: "children playing toys",
-    title: "Unleash Their Imagination",
-    subtitle: "Discover our new collection of creative toys.",
-    buttonText: "Shop New Arrivals",
-    href: "/products?category=new",
-  },
-  {
-    image: "https://placehold.co/1200x600.png",
-    hint: "building blocks colorful",
-    title: "Summer Sale is Here!",
-    subtitle: "Up to 40% off on selected items.",
-    buttonText: "Explore Deals",
-    href: "/products?sale=true",
-  },
-  {
-    image: "https://placehold.co/1200x600.png",
-    hint: "kids science kit",
-    title: "Learn & Play",
-    subtitle: "Educational toys that make learning fun.",
-    buttonText: "Discover More",
-    href: "/products?category=educational",
-  },
-];
+import { useTranslations } from "next-intl";
 
 export function HeroCarousel() {
+    const t = useTranslations("HeroCarousel");
     const plugin = React.useRef(
         Autoplay({ delay: 15000, stopOnInteraction: true, stopOnLastSnap: true })
     );
+
+    const slides = [
+      {
+        image: "https://placehold.co/1200x600.png",
+        hint: "children playing toys",
+        title: t('slide1Title'),
+        subtitle: t('slide1Subtitle'),
+        buttonText: t('slide1Button'),
+        href: "/products?category=new",
+      },
+      {
+        image: "https://placehold.co/1200x600.png",
+        hint: "building blocks colorful",
+        title: t('slide2Title'),
+        subtitle: t('slide2Subtitle'),
+        buttonText: t('slide2Button'),
+        href: "/products?sale=true",
+      },
+      {
+        image: "https://placehold.co/1200x600.png",
+        hint: "kids science kit",
+        title: t('slide3Title'),
+        subtitle: t('slide3Subtitle'),
+        buttonText: t('slide3Button'),
+        href: "/products?category=educational",
+      },
+    ];
 
   return (
     <section className="w-full">

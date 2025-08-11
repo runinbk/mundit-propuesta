@@ -1,27 +1,24 @@
 "use client";
 
-import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Globe, Menu, ToyBrick } from "lucide-react";
+import { useTranslations } from "next-intl";
+import Link from 'next-intl/link';
+import { usePathname } from "next-intl/navigation";
+import { Menu, ToyBrick } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { ThemeToggle } from "@/components/theme-toggle";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
-
-const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/products", label: "Products" },
-  { href: "/stores", label: "Stores" },
-];
+import { LanguageToggle } from "./language-toggle";
 
 export function AppHeader() {
+  const t = useTranslations("AppHeader");
   const pathname = usePathname();
+
+  const navLinks = [
+    { href: "/", label: t("home") },
+    { href: "/products", label: t("products") },
+    { href: "/stores", label: t("stores") },
+  ];
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -51,22 +48,7 @@ export function AppHeader() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-           <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Globe className="h-5 w-5" />
-                <span className="sr-only">Toggle language</span>
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
-              <DropdownMenuItem>
-                English
-              </DropdownMenuItem>
-              <DropdownMenuItem>
-                Español
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
+          <LanguageToggle />
 
           <div className="md:hidden">
             <Sheet>

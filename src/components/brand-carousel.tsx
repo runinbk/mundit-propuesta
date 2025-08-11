@@ -2,13 +2,14 @@
 
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
+import Link from "next-intl/link";
 import Autoplay from "embla-carousel-autoplay";
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
 } from "@/components/ui/carousel";
+import { useTranslations } from "next-intl";
 
 const brands = [
   { name: "ToyCo", logo: "https://placehold.co/200x100.png", hint: "company logo" },
@@ -22,15 +23,16 @@ const brands = [
 ];
 
 export function BrandCarousel() {
+  const t = useTranslations('HomePage');
   const plugin = React.useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: false })
+    Autoplay({ delay: 2000, stopOnInteraction: false, stopOnFocusIn: false })
   );
 
   return (
     <section className="py-12 md:py-16 bg-muted/50">
       <div className="container mx-auto px-4">
         <h2 className="text-2xl font-bold text-center mb-8 text-secondary font-headline">
-          Our Trusted Brands
+          {t('trustedBrands')}
         </h2>
         <Carousel
           plugins={[plugin.current]}

@@ -1,0 +1,84 @@
+{
+  "AppHeader": {
+    "home": "Inicio",
+    "products": "Productos",
+    "stores": "Sucursales",
+    "language": "Cambiar idioma"
+  },
+  "AppFooter": {
+    "tagline": "Tu mundo de diversión e imaginación.",
+    "contactUs": "Contáctanos",
+    "name": "Nombre",
+    "yourName": "Tu Nombre",
+    "email": "Correo",
+    "yourEmail": "Tu Correo",
+    "subject": "Asunto",
+    "subjectPlaceholder": "¿De qué se trata?",
+    "message": "Mensaje",
+    "messagePlaceholder": "Tu mensaje...",
+    "sendMessage": "Enviar Mensaje",
+    "quickLinks": "Enlaces Rápidos",
+    "aboutUs": "Sobre Nosotros",
+    "faq": "Preguntas Frecuentes",
+    "shippingReturns": "Envíos y Devoluciones",
+    "privacyPolicy": "Política de Privacidad",
+    "copyright": "Todos los derechos reservados."
+  },
+  "HomePage": {
+    "newArrivals": "Nuevos Productos",
+    "viewAll": "Ver Todos",
+    "knowMunditoys": "Conoce Munditoys",
+    "aboutText": "En Munditoys, creemos en el poder del juego. Desde 1995, nos hemos dedicado a traer alegría e inspirar la creatividad en niños de todas las edades con una selección curada de los mejores juguetes de todo el mundo.",
+    "learnMore": "Saber Más",
+    "trustedBrands": "Nuestras Marcas de Confianza"
+  },
+  "HeroCarousel": {
+    "slide1Title": "Desata Su Imaginación",
+    "slide1Subtitle": "Descubre nuestra nueva colección de juguetes creativos.",
+    "slide1Button": "Comprar Novedades",
+    "slide2Title": "¡Las Rebajas de Verano Están Aquí!",
+    "slide2Subtitle": "Hasta 40% de descuento en artículos seleccionados.",
+    "slide2Button": "Explorar Ofertas",
+    "slide3Title": "Aprende y Juega",
+    "slide3Subtitle": "Juguetes educativos que hacen que aprender sea divertido.",
+    "slide3Button": "Descubrir Más"
+  },
+  "ProductCard": {
+    "age": "Edad"
+  },
+  "ProductsPage": {
+    "title": "Nuestros Productos",
+    "subtitle": "Encuentra el juguete perfecto para cada edad e interés."
+  },
+  "ProductDetailPage": {
+    "backToCatalog": "Volver al Catálogo",
+    "description": "Descripción",
+    "availability": "Disponibilidad",
+    "checkAvailability": "Consulta disponibilidad en tu tienda más cercana.",
+    "findStores": "Encontrar Tiendas",
+    "relatedProducts": "Productos Relacionados",
+    "by": "de"
+  },
+  "AboutPage": {
+    "title": "Sobre Munditoys",
+    "subtitle": "Brindando alegría y fomentando la imaginación a través del poder del juego desde 1995.",
+    "ourStoryTitle": "Nuestra Historia",
+    "ourStoryText1": "Munditoys comenzó con una idea simple: crear un lugar donde los sueños de los niños cobran vida. Fundada en un pequeño garaje por un grupo de padres y educadores apasionados, nuestra misión era seleccionar a mano juguetes que no solo fueran divertidos, sino también seguros, duraderos y educativos.",
+    "ourStoryText2": "A lo largo de los años, hemos pasado de ser un favorito local a un nombre de confianza para las familias de todo el país, pero nuestros valores fundamentales siguen siendo los mismos. Creemos que cada juguete tiene el potencial de ser una herramienta para el aprendizaje, una chispa para la creatividad y un recuerdo preciado en proceso.",
+    "principlesTitle": "Nuestros Principios Fundamentales",
+    "qualityTitle": "Calidad y Seguridad",
+    "qualityText": "Revisamos meticulosamente cada producto para asegurarnos de que cumpla con los más altos estándares de seguridad y durabilidad.",
+    "educationTitle": "Juego Educativo",
+    "educationText": "Promovemos juguetes que inspiran la curiosidad, la resolución de problemas y el aprendizaje permanente.",
+    "communityTitle": "Enfoque en la Comunidad",
+    "communityText": "Estamos comprometidos a apoyar a las familias y crear un impacto positivo en nuestras comunidades.",
+    "teamTitle": "Conoce a Nuestro Equipo"
+  },
+  "StoresPage": {
+    "title": "Encuentra una Tienda",
+    "subtitle": "¡Ven a visitarnos! Encuentra tu sucursal de Munditoys más cercana."
+  },
+  "WhatsAppButton": {
+    "label": "Chatea por WhatsApp"
+  }
+}

@@ -1,7 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "next-intl/link";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { useTranslations } from "next-intl";
 
 type Product = {
   id: string;
@@ -17,6 +18,7 @@ interface ProductCardProps {
 }
 
 export function ProductCard({ product }: ProductCardProps) {
+  const t = useTranslations("ProductCard");
   return (
     <Link href={`/products/${product.id}`} className="group">
       <Card className="overflow-hidden h-full flex flex-col transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
@@ -37,7 +39,7 @@ export function ProductCard({ product }: ProductCardProps) {
             </h3>
           </div>
           <div className="mt-4">
-            <Badge variant="outline">Age: {product.age}</Badge>
+            <Badge variant="outline">{t('age')}: {product.age}</Badge>
           </div>
         </CardContent>
       </Card>

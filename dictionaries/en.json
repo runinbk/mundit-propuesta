@@ -1,0 +1,84 @@
+{
+  "AppHeader": {
+    "home": "Home",
+    "products": "Products",
+    "stores": "Stores",
+    "language": "Toggle language"
+  },
+  "AppFooter": {
+    "tagline": "Your world of fun and imagination.",
+    "contactUs": "Contact Us",
+    "name": "Name",
+    "yourName": "Your Name",
+    "email": "Email",
+    "yourEmail": "Your Email",
+    "subject": "Subject",
+    "subjectPlaceholder": "What is it about?",
+    "message": "Message",
+    "messagePlaceholder": "Your message...",
+    "sendMessage": "Send Message",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "faq": "FAQ",
+    "shippingReturns": "Shipping & Returns",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "All rights reserved."
+  },
+  "HomePage": {
+    "newArrivals": "New Arrivals",
+    "viewAll": "View All",
+    "knowMunditoys": "Know Munditoys",
+    "aboutText": "At Munditoys, we believe in the power of play. Since 1995, we have been dedicated to bringing joy and inspiring creativity in children of all ages with a curated selection of the best toys from around the world.",
+    "learnMore": "Learn More",
+    "trustedBrands": "Our Trusted Brands"
+  },
+  "HeroCarousel": {
+    "slide1Title": "Unleash Their Imagination",
+    "slide1Subtitle": "Discover our new collection of creative toys.",
+    "slide1Button": "Shop New Arrivals",
+    "slide2Title": "Summer Sale is Here!",
+    "slide2Subtitle": "Up to 40% off on selected items.",
+    "slide2Button": "Explore Deals",
+    "slide3Title": "Learn & Play",
+    "slide3Subtitle": "Educational toys that make learning fun.",
+    "slide3Button": "Discover More"
+  },
+  "ProductCard": {
+    "age": "Age"
+  },
+  "ProductsPage": {
+    "title": "Our Products",
+    "subtitle": "Find the perfect toy for every age and interest."
+  },
+  "ProductDetailPage": {
+    "backToCatalog": "Back to Catalog",
+    "description": "Description",
+    "availability": "Availability",
+    "checkAvailability": "Check availability at your nearest store.",
+    "findStores": "Find Stores",
+    "relatedProducts": "Related Products",
+    "by": "by"
+  },
+  "AboutPage": {
+    "title": "About Munditoys",
+    "subtitle": "Bringing joy and fostering imagination through the power of play since 1995.",
+    "ourStoryTitle": "Our Story",
+    "ourStoryText1": "Munditoys began with a simple idea: to create a place where children's dreams come to life. Founded in a small garage by a group of passionate parents and educators, our mission was to hand-pick toys that weren't just fun, but also safe, durable, and educational.",
+    "ourStoryText2": "Over the years, we've grown from a local favorite into a trusted name for families across the country, but our core values remain the same. We believe that every toy has the potential to be a tool for learning, a spark for creativity, and a cherished memory in the making.",
+    "principlesTitle": "Our Core Principles",
+    "qualityTitle": "Quality & Safety",
+    "qualityText": "We meticulously vet every product to ensure it meets the highest standards of safety and durability.",
+    "educationTitle": "Educational Play",
+    "educationText": "We champion toys that inspire curiosity, problem-solving, and lifelong learning.",
+    "communityTitle": "Community Focus",
+    "communityText": "We're committed to supporting families and creating a positive impact in our communities.",
+    "teamTitle": "Meet Our Team"
+  },
+  "StoresPage": {
+    "title": "Find a Store",
+    "subtitle": "Come visit us! Find your nearest Munditoys location."
+  },
+  "WhatsAppButton": {
+    "label": "Chat on WhatsApp"
+  }
+}
