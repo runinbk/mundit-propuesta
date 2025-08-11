@@ -1,11 +1,15 @@
 import Link from "next/link";
 import { ToyBrick, Twitter, Facebook, Instagram } from "lucide-react";
+import { Input } from "./ui/input";
+import { Textarea } from "./ui/textarea";
+import { Button } from "./ui/button";
+import { Label } from "./ui/label";
 
 export function AppFooter() {
   return (
     <footer className="bg-secondary text-secondary-foreground">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2">
               <ToyBrick className="h-8 w-8 text-primary" />
@@ -14,32 +18,46 @@ export function AppFooter() {
             <p className="text-sm text-secondary-foreground/80">
               Your world of fun and imagination.
             </p>
-          </div>
-          <div>
-            <h3 className="font-semibold mb-4">Quick Links</h3>
-            <ul className="space-y-2">
-              <li><Link href="/products" className="text-sm hover:text-primary transition-colors">Products</Link></li>
-              <li><Link href="/stores" className="text-sm hover:text-primary transition-colors">Store Locator</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">About Us</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Contact</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h3 className="font-semibold mb-4">Customer Service</h3>
-            <ul className="space-y-2">
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">FAQ</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Shipping & Returns</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Privacy Policy</Link></li>
-              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Terms of Service</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h3 className="font-semibold mb-4">Follow Us</h3>
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-4 mt-4">
               <Link href="#" aria-label="Twitter"><Twitter className="h-6 w-6 hover:text-primary transition-colors" /></Link>
               <Link href="#" aria-label="Facebook"><Facebook className="h-6 w-6 hover:text-primary transition-colors" /></Link>
               <Link href="#" aria-label="Instagram"><Instagram className="h-6 w-6 hover:text-primary transition-colors" /></Link>
             </div>
+          </div>
+          <div className="md:col-span-2">
+            <h3 className="font-semibold mb-4 text-lg">Contact Us</h3>
+            <form className="space-y-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-2">
+                  <Label htmlFor="name" className="text-secondary-foreground/80">Name</Label>
+                  <Input id="name" placeholder="Your Name" className="bg-background/10 border-secondary-foreground/30 text-secondary-foreground placeholder:text-secondary-foreground/60" />
+                </div>
+                <div className="space-y-2">
+                  <Label htmlFor="email" className="text-secondary-foreground/80">Email</Label>
+                  <Input id="email" type="email" placeholder="Your Email" className="bg-background/10 border-secondary-foreground/30 text-secondary-foreground placeholder:text-secondary-foreground/60" />
+                </div>
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="subject" className="text-secondary-foreground/80">Subject</Label>
+                <Input id="subject" placeholder="What is it about?" className="bg-background/10 border-secondary-foreground/30 text-secondary-foreground placeholder:text-secondary-foreground/60" />
+              </div>
+              <div className="space-y-2">
+                 <Label htmlFor="message" className="text-secondary-foreground/80">Message</Label>
+                 <Textarea id="message" placeholder="Your message..." className="bg-background/10 border-secondary-foreground/30 text-secondary-foreground placeholder:text-secondary-foreground/60" />
+              </div>
+              <Button type="submit" className="bg-primary hover:bg-primary/90 text-primary-foreground">Send Message</Button>
+            </form>
+          </div>
+          <div>
+            <h3 className="font-semibold mb-4 text-lg">Quick Links</h3>
+            <ul className="space-y-2">
+              <li><Link href="/products" className="text-sm hover:text-primary transition-colors">Products</Link></li>
+              <li><Link href="/stores" className="text-sm hover:text-primary transition-colors">Store Locator</Link></li>
+              <li><Link href="/about" className="text-sm hover:text-primary transition-colors">About Us</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">FAQ</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Shipping & Returns</Link></li>
+              <li><Link href="#" className="text-sm hover:text-primary transition-colors">Privacy Policy</Link></li>
+            </ul>
           </div>
         </div>
         <div className="border-t border-secondary-foreground/20 mt-8 pt-6 text-center text-sm text-secondary-foreground/60">

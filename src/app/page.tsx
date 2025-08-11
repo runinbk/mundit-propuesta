@@ -62,6 +62,23 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+       <section className="py-12 md:py-24 bg-muted/50">
+        <div className="container mx-auto px-4 text-center max-w-3xl">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
+            Conoce Munditoys
+          </h2>
+          <p className="text-muted-foreground mb-8">
+            En Munditoys, creemos en el poder del juego. Desde 1995, nos hemos dedicado a traer alegría e inspirar la creatividad en niños de todas las edades con una selección curada de los mejores juguetes de todo el mundo.
+          </p>
+          <Button asChild size="lg">
+            <Link href="/about">
+              Saber Más
+            </Link>
+          </Button>
+        </div>
+      </section>
+
       <BrandCarousel />
     </div>
   );

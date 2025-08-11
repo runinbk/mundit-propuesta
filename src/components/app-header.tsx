@@ -2,11 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CircleUserRound, Menu, ToyBrick } from "lucide-react";
+import { Globe, Menu, ToyBrick } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { SearchBar } from "@/components/search-bar";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -44,15 +49,24 @@ export function AppHeader() {
           </nav>
         </div>
 
-        <div className="flex items-center gap-4">
-          <div className="hidden sm:block">
-            <SearchBar />
-          </div>
+        <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Button variant="ghost" size="icon">
-            <CircleUserRound className="h-5 w-5" />
-            <span className="sr-only">User Account</span>
-          </Button>
+           <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="icon">
+                <Globe className="h-5 w-5" />
+                <span className="sr-only">Toggle language</span>
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuItem>
+                English
+              </DropdownMenuItem>
+              <DropdownMenuItem>
+                Español
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
 
           <div className="md:hidden">
             <Sheet>
@@ -82,9 +96,6 @@ export function AppHeader() {
                       </Link>
                     ))}
                   </nav>
-                  <div className="sm:hidden mt-4">
-                    <SearchBar />
-                  </div>
                 </div>
               </SheetContent>
             </Sheet>

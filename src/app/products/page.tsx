@@ -1,5 +1,6 @@
 import { ProductCard } from "@/components/product-card";
 import { ProductFilters } from "@/components/product-filters";
+import { SearchBar } from "@/components/search-bar";
 
 // Mock data for demonstration
 const allProducts = [
@@ -30,6 +31,9 @@ export default function ProductsPage() {
           <ProductFilters />
         </aside>
         <main className="md:col-span-3">
+          <div className="mb-6">
+            <SearchBar />
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {allProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
