@@ -45,7 +45,7 @@ export function BrandCarousel() {
             loop: true,
           }}
         >
-          <CarouselContent className="-ml-4">
+          <CarouselContent className="-ml-4 animate-brand-scroll">
             {brands.concat(brands).map((brand, index) => ( // Duplicate for seamless loop
               <CarouselItem key={index} className="pl-4 basis-1/3 sm:basis-1/4 md:basis-1/5 lg:basis-1/6">
                 <Link

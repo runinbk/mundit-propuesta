@@ -17,7 +17,7 @@ import { useTranslations } from "next-intl";
 export function HeroCarousel() {
     const t = useTranslations("HeroCarousel");
     const plugin = React.useRef(
-        Autoplay({ delay: 8000, stopOnInteraction: true })
+        Autoplay({ delay: 7000, stopOnInteraction: true })
     );
 
     const slides = [
