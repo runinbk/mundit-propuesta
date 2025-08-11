@@ -9,35 +9,35 @@ import { useTranslations } from "next-intl";
 const featuredProducts = [
   {
     id: '1',
-    name: "Dino Explorer Playset",
-    brand: "ToyCo",
+    name: "Colorful Building Block Set",
+    brand: "Generic Blocks Brand",
     age: "3-5",
     image: "https://placehold.co/400x400.png",
-    hint: "dinosaur toys"
+    hint: "colorful building blocks"
   },
   {
     id: '2',
-    name: "Galactic Starship",
-    brand: "CosmoToys",
+    name: "Adventure Action Figure",
+    brand: "Adventure Figures",
     age: "6-8",
     image: "https://placehold.co/400x400.png",
-    hint: "space ship"
+    hint: "superhero action figure"
   },
   {
     id: '3',
-    name: "Enchanted Castle",
-    brand: "FairyTale",
+    name: "Creative Princess Doll",
+    brand: "Creative Dolls",
     age: "4-7",
     image: "https://placehold.co/400x400.png",
-    hint: "princess castle"
+    hint: "elegant princess doll"
   },
   {
     id: '4',
-    name: "Robo-Bot Builder Kit",
-    brand: "Innovate",
+    name: "Remote-Controlled Car",
+    brand: "Electronic Toys Co.",
     age: "8+",
     image: "https://placehold.co/400x400.png",
-    hint: "robot kit"
+    hint: "red sports car"
   },
 ];
 

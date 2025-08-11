@@ -11,14 +11,14 @@ import {
 import { useTranslations } from "next-intl";
 
 const brands = [
-  { name: "ToyCo", logo: "https://placehold.co/200x100.png", hint: "company logo" },
-  { name: "CosmoToys", logo: "https://placehold.co/200x100.png", hint: "toy brand" },
-  { name: "FairyTale", logo: "https://placehold.co/200x100.png", hint: "playful logo" },
-  { name: "Innovate", logo: "https://placehold.co/200x100.png", hint: "tech logo" },
-  { name: "PuzzleMe", logo: "https://placehold.co/200x100.png", hint: "logo puzzle" },
-  { name: "ArtFun", logo: "https://placehold.co/200x100.png", hint: "arts crafts" },
-  { name: "BuildIt", logo: "https://placehold.co/200x100.png", hint: "construction logo" },
-  { name: "GameTime", logo: "https://placehold.co/200x100.png", hint: "board game" },
+  { name: "Generic Blocks Brand", logo: "https://placehold.co/200x100.png", hint: "blocks logo" },
+  { name: "Adventure Figures", logo: "https://placehold.co/200x100.png", hint: "adventure logo" },
+  { name: "Creative Dolls", logo: "https://placehold.co/200x100.png", hint: "dolls logo" },
+  { name: "Puzzle Masters", logo: "https://placehold.co/200x100.png", hint: "puzzle logo" },
+  { name: "Electronic Toys Co.", logo: "https://placehold.co/200x100.png", hint: "tech toy logo" },
+  { name: "Art-a-Roo", logo: "https://placehold.co/200x100.png", hint: "art logo" },
+  { name: "Construct-a-World", logo: "https://placehold.co/200x100.png", hint: "construction logo" },
+  { name: "Gamer's Guild", logo: "https://placehold.co/200x100.png", hint: "game logo" },
 ];
 
 export function BrandCarousel() {

@@ -11,25 +11,25 @@ import { useTranslations } from 'next-intl';
 // Mock data for a single product. In a real app, you'd fetch this based on the productId param.
 const product = {
   id: '1',
-  name: "Dino Explorer Playset",
-  brand: "ToyCo",
+  name: "Colorful Building Block Set",
+  brand: "Generic Blocks Brand",
   age: "3-5",
-  sku: "TC-DINO-001",
-  description: "Embark on a prehistoric adventure with the Dino Explorer Playset! This set includes three highly-detailed dinosaur figures, a rugged exploration vehicle, and various accessories. Made from durable, non-toxic plastic, it's perfect for encouraging imaginative play and a love for natural history. Safety tested for children ages 3 and up. Adult supervision recommended for small parts.",
+  sku: "GBB-BLKS-001",
+  description: "Unleash creativity with this vibrant set of 150 building blocks. Perfect for developing fine motor skills and encouraging imaginative play. Made from durable, non-toxic plastic, these blocks are safe for children ages 3 and up.",
   images: [
-    { src: "https://placehold.co/600x600.png", hint: "dinosaur toy set" },
-    { src: "https://placehold.co/600x600.png", hint: "toy vehicle" },
-    { src: "https://placehold.co/600x600.png", hint: "t-rex toy" },
+    { src: "https://placehold.co/600x600.png", hint: "colorful block set" },
+    { src: "https://placehold.co/600x600.png", hint: "child building blocks" },
+    { src: "https://placehold.co/600x600.png", hint: "block castle" },
   ],
-  videoUrl: null, // Placeholder for a video URL
+  videoUrl: null,
 };
 
 // Mock data for related products
 const relatedProducts = [
-  { id: '12', name: "Dinosaur Fossil Dig", brand: "ToyCo", age: "6-8", image: "https://placehold.co/400x400.png", hint: "fossil kit" },
-  { id: '2', name: "Galactic Starship", brand: "CosmoToys", age: "6-8", image: "https://placehold.co/400x400.png", hint: "space ship" },
-  { id: '7', name: "Mega Crane Construction", brand: "BuildIt", age: "6-8", image: "https://placehold.co/400x400.png", hint: "construction toy" },
-  { id: '4', name: "Robo-Bot Builder Kit", brand: "Innovate", age: "8+", image: "https://placehold.co/400x400.png", hint: "robot kit" },
+  { id: '12', name: "Dinosaur Fossil Dig", brand: "ToyCo", age: "6-8", image: "https://placehold.co/400x400.png", hint: "excavation kit" },
+  { id: '2', name: "Adventure Action Figure", brand: "Adventure Figures", age: "6-8", image: "https://placehold.co/400x400.png", hint: "space explorer figure" },
+  { id: '7', name: "Mega Crane Construction Set", brand: "Construct-a-World", age: "6-8", image: "https://placehold.co/400x400.png", hint: "toy construction crane" },
+  { id: '4', name: "Remote-Controlled Car", brand: "Electronic Toys Co.", age: "8+", image: "https://placehold.co/400x400.png", hint: "blue race car" },
 ];
 
 

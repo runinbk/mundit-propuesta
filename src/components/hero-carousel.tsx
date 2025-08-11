@@ -23,7 +23,7 @@ export function HeroCarousel() {
     const slides = [
       {
         image: "https://placehold.co/1200x600.png",
-        hint: "children playing toys",
+        hint: "happy children playing",
         title: t('slide1Title'),
         subtitle: t('slide1Subtitle'),
         buttonText: t('slide1Button'),
@@ -31,7 +31,7 @@ export function HeroCarousel() {
       },
       {
         image: "https://placehold.co/1200x600.png",
-        hint: "building blocks colorful",
+        hint: "family playing board game",
         title: t('slide2Title'),
         subtitle: t('slide2Subtitle'),
         buttonText: t('slide2Button'),
@@ -39,7 +39,7 @@ export function HeroCarousel() {
       },
       {
         image: "https://placehold.co/1200x600.png",
-        hint: "kids science kit",
+        hint: "child building robot",
         title: t('slide3Title'),
         subtitle: t('slide3Subtitle'),
         buttonText: t('slide3Button'),
