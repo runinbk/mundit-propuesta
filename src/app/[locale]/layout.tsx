@@ -1,19 +1,12 @@
-import type { Metadata } from 'next';
 import { AppHeader } from '@/components/app-header';
 import { AppFooter } from '@/components/app-footer';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Toaster } from '@/components/ui/toaster';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import '../globals.css';
 import { useTranslations } from 'next-intl';
 import {NextIntlClientProvider} from 'next-intl';
 import {getMessages} from 'next-intl/server';
-
-export const metadata: Metadata = {
-  title: 'Munditoys - Your World of Fun',
-  description: 'The best toys for all ages. Explore our collections and find the perfect gift.',
-};
 
 const WhatsAppIcon = () => (
     <svg
@@ -54,30 +47,21 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-      </head>
-      <body className="font-body antialiased">
-        <NextIntlClientProvider messages={messages}>
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="system"
-            enableSystem
-            disableTransitionOnChange
-          >
-            <div className="flex min-h-screen flex-col">
-              <AppHeader />
-              <main className="flex-1">{children}</main>
-              <AppFooter />
-            </div>
-            <WhatsAppButton />
-            <Toaster />
-          </ThemeProvider>
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <NextIntlClientProvider locale={locale} messages={messages}>
+      <ThemeProvider
+        attribute="class"
+        defaultTheme="system"
+        enableSystem
+        disableTransitionOnChange
+      >
+        <div className="flex min-h-screen flex-col">
+          <AppHeader />
+          <main className="flex-1">{children}</main>
+          <AppFooter />
+        </div>
+        <WhatsAppButton />
+        <Toaster />
+      </ThemeProvider>
+    </NextIntlClientProvider>
   );
 }

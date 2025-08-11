@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname } from 'next-intl/navigation';
+import { useRouter, usePathname } from 'next/navigation';
 import { useTransition } from 'react';
 
 import { Button } from '@/components/ui/button';
@@ -20,8 +20,9 @@ export function LanguageToggle() {
   const pathname = usePathname();
 
   function onSelectChange(nextLocale: string) {
+    const newPath = pathname.startsWith(`/${locale}`) ? pathname.replace(`/${locale}`, `/${nextLocale}`) : `/${nextLocale}${pathname}`;
     startTransition(() => {
-      router.replace(pathname, { locale: nextLocale });
+      router.replace(newPath);
     });
   }
   
