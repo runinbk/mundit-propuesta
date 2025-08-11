@@ -3,7 +3,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import Autoplay from "embla-carousel-autoplay";
 import {
   Carousel,
   CarouselContent,
@@ -26,28 +25,17 @@ export function BrandCarousel() {
   const t = useTranslations('HomePage');
 
   return (
-    <section className="py-12 md:py-16 bg-muted/50">
+    <section className="py-12 md:py-16 bg-muted/50 overflow-hidden">
       <div className="container mx-auto px-4">
         <h2 className="text-2xl font-bold text-center mb-8 text-secondary font-headline">
           {t('trustedBrands')}
         </h2>
-        <Carousel
-           plugins={[
-            Autoplay({
-              delay: 0,
-              stopOnInteraction: false,
-              stopOnMouseEnter: false,
-            }),
-          ]}
-          className="w-full"
-          opts={{
-            align: "start",
-            loop: true,
-          }}
-        >
-          <CarouselContent className="-ml-4 animate-brand-scroll">
-            {brands.concat(brands).map((brand, index) => ( // Duplicate for seamless loop
-              <CarouselItem key={index} className="pl-4 basis-1/3 sm:basis-1/4 md:basis-1/5 lg:basis-1/6">
+        <div
+          className="w-full inline-flex flex-nowrap"
+          >
+           <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-brand-scroll">
+            {brands.map((brand, index) => (
+              <li key={`${brand.name}-${index}`}>
                 <Link
                   href={`/products?brand=${encodeURIComponent(brand.name)}`}
                   className="group"
@@ -64,10 +52,32 @@ export function BrandCarousel() {
                     />
                   </div>
                 </Link>
-              </CarouselItem>
+              </li>
             ))}
-          </CarouselContent>
-        </Carousel>
+          </ul>
+           <ul className="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-brand-scroll" aria-hidden="true">
+            {brands.map((brand, index) => (
+              <li key={`${brand.name}-${index}-clone`}>
+                <Link
+                  href={`/products?brand=${encodeURIComponent(brand.name)}`}
+                  className="group"
+                  aria-label={`Shop ${brand.name} products`}
+                >
+                  <div className="p-4 bg-background rounded-lg flex justify-center items-center h-24 aspect-video grayscale opacity-60 transition-all duration-300 group-hover:grayscale-0 group-hover:opacity-100 group-hover:shadow-md">
+                    <Image
+                      src={brand.logo}
+                      alt={`${brand.name} logo`}
+                      width={150}
+                      height={75}
+                      className="object-contain"
+                      data-ai-hint={brand.hint}
+                    />
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
